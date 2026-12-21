@@ -2001,7 +2001,7 @@ export default function App() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `nNBA_sim_${league.season}.json`;
+    a.download = `ANBA_sim_${league.season}.json`;
     a.click();
     URL.revokeObjectURL(url);
     showToast('League JSON exported!', 'success');
@@ -2050,7 +2050,7 @@ export default function App() {
                 <div className="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400">
                   <Trophy className="w-6 h-6" />
                 </div>
-                <h1 className="text-3xl font-bold tracking-tight text-white">nNBA sim</h1>
+                <h1 className="text-3xl font-bold tracking-tight text-white">ANBA Sim</h1>
               </div>
               <p className="text-zinc-400 text-sm">Select your franchise to begin your GM career. 30 teams • 82 games • $140M Hard Cap.</p>
             </div>
@@ -2556,7 +2556,7 @@ export default function App() {
               <Trophy className="w-4 h-4" />
             </div>
             <div>
-              <div className="font-bold text-sm tracking-tight text-white">nNBA sim</div>
+              <div className="font-bold text-sm tracking-tight text-white">ANBA Sim</div>
               <div className="text-[11px] text-zinc-400 tabular-nums">Season {league.season} • {league.phase.replace('OFFSEASON_', '').replace('_', ' ')}</div>
             </div>
           </div>
